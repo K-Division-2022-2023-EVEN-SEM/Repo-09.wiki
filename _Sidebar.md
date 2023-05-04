@@ -28,5 +28,6 @@
 | |Portability|-4|Less compact compared to reference|
 | |Reliability|5|Generates characters accurately without many errors and motor has more control and reliability of movement. No contact brushes|
 | |Cost|-7|More compared to reference|
-|2|
+|2|Size|5|More compact compared to reference|
+| |Ease of use|0|Same as reference(raising of rods)|
 
